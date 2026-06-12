@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec instructions *)",
+      "Bash(./mvnw dependency:resolve)",
+      "Bash(openspec new *)",
+      "Bash(openspec status *)",
+      "Bash(./mvnw clean *)",
+      "Bash(kill 11858)",
+      "Bash(./mvnw test *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('tasks status:', [a for a in d['artifacts'] if a['id']=='tasks'][0]['status']\\)\")",
+      "Bash(jar tf *)",
+      "Bash(grep -v \"\\\\\\\\$\")",
+      "Bash(./mvnw compile *)",
+      "Bash(openspec validate *)",
+      "Bash(openspec --help)",
+      "Bash(openspec sync *)",
+      "Bash(echo \"EXIT=$?\")"
+    ]
+  }
+}

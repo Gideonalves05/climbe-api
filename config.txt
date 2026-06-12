@@ -1,0 +1,8 @@
+Para testar (requer Docker com MySQL)
+
+  ./mvnw spring-boot:run
+
+  Depois em http://localhost:8080/swagger-ui.html:
+
+  - POST /auth/login → { "email": "gideon.fame.94@gmail.com", "senha": "admin123" }
+  - Copiar o token JWT retornado → usar como Bearer <token> nas próximas requisições
